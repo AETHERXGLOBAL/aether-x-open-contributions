@@ -2,6 +2,10 @@
 
 **Snapshot:** 2026-11-03. Original upstream authors retain full credit for their own code and tests.
 
+## 22 December 2026 — Cloudflare report resolved by upstream
+
+[Cloudflare workers-sdk #16755](https://github.com/cloudflare/workers-sdk/issues/16755), reported by AETHER, was closed as completed on 11 December 2026 by the merged upstream-authored [PR #17527](https://github.com/cloudflare/workers-sdk/pull/17527). Credit is for the defect report, not authorship of the merged fix. [Verified outcome and follow-up record](../docs/STATUS_UPDATE_2026-12-22_EXTERNAL_CONTRIBUTIONS.md). Three previously recorded direct authored merges were reconfirmed without double-counting.
+
 ## 25 November 2026 — Apache Ballista #2775 accepted and merged upstream
 
 - **[Apache DataFusion Ballista #2775](https://github.com/apache/datafusion-ballista/pull/2775) — `MERGED_AUTHORED_PR`.** GitHub author: `aetherxeg-source`; accepted and merged by maintainer `andygrove` on 24 November 2026 at 23:54 UTC (25 November in Cairo); [upstream merge commit `9c0e89fa`](https://github.com/apache/datafusion-ballista/commit/9c0e89fafe136973445072719198e0801f92b29d).
